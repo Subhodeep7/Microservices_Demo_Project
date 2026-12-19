@@ -1,0 +1,63 @@
+# =====================================
+# Java compiled files
+# =====================================
+*.class
+
+# =====================================
+# Maven build files
+# =====================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# =====================================
+# IntelliJ IDEA
+# =====================================
+.idea/
+*.iml
+*.iws
+out/
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# =====================================
+# Operating System files
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# Temporary files
+# =====================================
+*.tmp
+*.bak
+*.swp
+
+# =====================================
+# Java profiling files
+# =====================================
+*.jfr
+
+# =====================================
+# Local Zipkin files
+# =====================================
+zipkin.jar
+zipkin.jar.asc
+zipkin.jar.md5
